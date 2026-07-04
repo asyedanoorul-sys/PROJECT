@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Data & MLflow local stores
+data/*
+!data/.gitkeep
+mlruns/
+mlartifacts/
+reports/
+
+# Trained weights (regenerate via training/train.py).
+# Comment the next two lines out if you want to commit weights for Docker builds.
+models/*.pt
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
